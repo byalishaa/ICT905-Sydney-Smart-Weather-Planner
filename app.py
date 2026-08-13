@@ -159,8 +159,8 @@ def index():
             except requests.Timeout:
                 error = "A data service took too long to respond. Please try again."
             except requests.RequestException as e:
-    print("API ERROR:", repr(e), flush=True)
-    error = "A third-party data service is temporarily unavailable. Please try again later."
+                print("API ERROR:", repr(e), flush=True)
+                error = "A third-party data service is temporarily unavailable. Please try again later."
             except (KeyError, TypeError, IndexError):
                 error = "The data service returned an unexpected response."
 
