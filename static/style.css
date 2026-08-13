@@ -1,0 +1,113 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #172033;
+}
+
+.container {
+    width: min(1050px, 92%);
+    margin: 0 auto;
+    padding: 42px 0;
+}
+
+header { margin-bottom: 24px; }
+h1 { margin: 4px 0 12px; font-size: clamp(2rem, 5vw, 3.4rem); }
+h2 { margin-top: 0; }
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    font-weight: 700;
+    font-size: .78rem;
+}
+
+.panel {
+    background: white;
+    border-radius: 18px;
+    padding: 24px;
+    margin-bottom: 22px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.06);
+}
+
+label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.search-row {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 13px 14px;
+    border: 1px solid #bac4d3;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+button {
+    border: 0;
+    border-radius: 10px;
+    padding: 13px 18px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.cards, .forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.card, .forecast-card {
+    background: #f7f9fc;
+    border: 1px solid #e0e5ed;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.card span { display: block; font-size: .9rem; }
+.card strong { display: block; font-size: 1.5rem; margin-top: 6px; }
+
+.summary {
+    margin: 20px 0;
+    padding: 16px;
+    border-left: 4px solid #172033;
+    background: #f7f9fc;
+}
+
+.error {
+    margin-top: 14px;
+    padding: 12px;
+    border-radius: 10px;
+    background: #fff1f1;
+    color: #8b1d1d;
+}
+
+#map {
+    height: 360px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+footer {
+    font-size: .85rem;
+    opacity: .8;
+    padding: 10px 2px 30px;
+}
+
+@media (max-width: 760px) {
+    .search-row { flex-direction: column; }
+    .cards, .forecast-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 470px) {
+    .cards, .forecast-grid { grid-template-columns: 1fr; }
+}
